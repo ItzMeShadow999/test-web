@@ -2005,7 +2005,7 @@ body.nav-open .site-header.scrolled {
 
 /* Header: two-line wordmark, rule, mono caps tabs split by slashes */
 .logo-mark { width: 30px; height: 30px; }
-.logo-text { display: grid; font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 24px; line-height: 0.9; }
+.logo-text { display: grid; font-family: "Times New Roman", Georgia, serif; font-weight: 400; font-size: 24px; line-height: 0.9; }
 .logo-text small { font-size: 18px; }
 .header-inner::before { content: ""; order: 1; flex: 1; height: 1px; background: var(--text-faint); }
 .primary-nav { order: 2; margin-left: 0; gap: 14px; font-size: 12.5px; letter-spacing: 0.06em; text-transform: uppercase; }
