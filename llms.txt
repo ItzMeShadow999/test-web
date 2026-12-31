@@ -1,0 +1,23 @@
+# Shadow (ItzMeShadow999)
+
+> Portfolio of Shadow, a developer who builds tools around Discord. The main project is CustomBadges, a cross-client custom profile badge system for Vencord, Equicord, BetterDiscord, userscripts and browser extensions, backed by a Cloudflare Worker. Other work includes browser tools, a Chrome extension and small console scripts.
+
+## Site pages
+
+- [Portfolio](https://itzmeshadow.is-a.dev/): Main page with the featured project, side quests, experiments and GitHub stats.
+- [Archive](https://itzmeshadow.is-a.dev/archive.html): Older and retired projects, repositories and gists kept for the record.
+- [API status](https://itzmeshadow.is-a.dev/api.html): Live health of the CustomBadges Worker API: uptime, latency and request volume.
+
+## Projects
+
+- [CustomBadges](https://custombadges.pages.dev/): One custom badge shown on everyone's screen across Vencord, Equicord, BetterDiscord, a userscript and a browser extension. Cloudflare Worker and KV backend, Discord OAuth session tokens for writes. TypeScript and JavaScript, GPL-3.0 and MIT.
+- [Badges presets repo](https://github.com/ItzMeShadow999/Badges): Badge presets for CustomBadges.
+- [Overhear](https://github.com/ItzMeShadow999/Overhear): Userscript that adds a music-ID button to videos on YouTube, Instagram, X, Reddit and more, matching the song through a local Flask server and returning a yt-dlp command.
+- [UserNetwork](https://github.com/ItzMeShadow999/UserNetwork): Manifest V3 Chrome extension that checks site response time, connection info and latency to five public DNS resolvers.
+- [Widget Image Studio](https://widgetimagestudio.vercel.app/): Client-side browser studio for cropping, converting and color grading images and GIFs for Discord widgets. [Source](https://github.com/ItzMeShadow999/Widget-Image-Studio).
+
+## Optional
+
+- [GitHub profile](https://github.com/ItzMeShadow999): All public repositories and gists.
+- [YouTube](https://www.youtube.com/@ItzMeShadow999)
+- [Last.fm](https://www.last.fm/user/ItzMeShadow999)
