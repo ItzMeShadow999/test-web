@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Archive | Shadow (ItzMeShadow999)</title>
+  <meta name="description" content="Older and retired projects by Shadow (ItzMeShadow999): repositories and gists kept for the record.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://itzmeshadow.is-a.dev/archive.html">
+  <link rel="preload" href="fonts/jetbrains-mono-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/jetbrains-mono-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Shadow (ItzMeShadow999)">
+  <meta property="og:title" content="Archive | Shadow (ItzMeShadow999)">
+  <meta property="og:description" content="Older and retired projects by Shadow (ItzMeShadow999): repositories and gists kept for the record.">
+  <meta property="og:url" content="https://itzmeshadow.is-a.dev/archive.html">
+  <meta property="og:image" content="https://i.ibb.co/xSYrmJm3/web-banner-banner.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/sc-player.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <!--
+    GLOBAL NAV (for AIs and humans editing this site)
+    The header below (desktop .primary-nav AND .mobile-nav) is shared by EVERY page:
+    index.html, archive.html, api.html, and any page added later.
+    - If you add, remove, rename or reorder a tab, or add a new page, update the nav in ALL pages, in BOTH the
+      desktop nav and the mobile nav. Keep the same tabs in the same order everywhere.
+    - Only three things may differ per page: (1) on index.html in-page links are "#work", on every other page they
+      are "index.html#work"; (2) the logo links to "#top" on index.html and "index.html" elsewhere;
+      (3) aria-current="page" goes on the tab for the page you are on, and only there.
+    - Every page must also load style.css and script.js (the nav toggle and header behavior live there),
+      plus js/cursor.js (the custom cursor) — it's global, not index-only.
+    - The "now playing" chip (.sc-player) is part of the shared block too: a direct child of .site-header,
+      BEFORE .header-inner, so it sits flush against the true left edge of the header. Every page also
+      loads css/sc-player.css plus js/visualizer.js and js/soundcloud-player.js at the bottom.
+    - The chip is a PLAYLIST (data-tracks, a JSON array), not a single track: tracks play in that
+      order, auto-advance on finish, and loop back to the first track after the last one. To add,
+      remove or reorder a track, edit the JSON array below (and keep every other page's chip in
+      sync — this markup is duplicated per page, not templated). Each entry needs "url" (the
+      SoundCloud track page) and "waveform" (its precomputed bars file — a
+      compact binary, not JSON; see audio/convert_waveform.py).
+    - The FOOTER is global too, but it lives in footer.js (one file, one edit). Its Sitemap tabs must match this nav.
+  -->
+  <header class="site-header" id="site-header">
+    <!-- Now playing: SoundCloud chip (album art, bar visualizer, track name, progress, timer).
+         Built by js/soundcloud-player.js from data-tracks (a JSON playlist). Pinned flush to the
+         left edge of the header itself (see .sc-player position rules in sc-player.css) so it never
+         inherits .header-inner's left padding. -->
+    <div class="sc-player" data-tracks='[
+        {"url":"https://soundcloud.com/perturbator/perturbator-future-club","waveform":"audio/waveform.bin"},
+        {"url":"https://soundcloud.com/recordmakers/11-kavinsky-nightcall-1","waveform":"audio/waveform_24freq_30fps.bin"},
+        {"url":"https://soundcloud.com/retrynth/moon-dust","waveform":"audio/moondust_waveform.bin"}
+      ]' role="group" aria-label="Now playing"></div>
+
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <svg class="logo-mark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg>
+        <span class="logo-text">Discord<small>literally.shadow</small></span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#side-quests">Side Quests</a>
+        <a href="index.html#experiments">Experiments</a>
+        <a href="archive.html" aria-current="page">Archive</a>
+        <a href="api.html">API</a>
+        <a href="https://github.com/ItzMeShadow999" target="_blank" rel="noopener">
+          GitHub
+        </a>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <nav aria-label="Mobile">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#side-quests">Side Quests</a>
+        <a href="index.html#experiments">Experiments</a>
+        <a href="archive.html" aria-current="page">Archive</a>
+        <a href="api.html">API</a>
+        <a href="index.html#github">GitHub</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="archive" id="archive">
+      <div class="section-inner">
+        <p class="eyebrow reveal-up">Archive</p>
+        <h2 class="reveal-up">Old work, kept for the record.</h2>
+
+        <div class="quest-grid">
+
+          <article class="archive-card reveal-up">
+            <div class="archive-head">
+              <h3>Now-Playing.fm</h3>
+              <span class="archived-tag">Repo</span>
+            </div>
+            <p>Headless Last.fm to Discord widget sync. A small Node backend managed by PM2, with a PowerShell dashboard for tweaking settings on the fly.</p>
+            <div class="chip-row">
+              <span class="chip">PowerShell</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">Batch</span>
+              <span class="chip">MIT</span>
+            </div>
+            <a class="gist-link" href="https://github.com/ItzMeShadow999/Now-Playing.fm" target="_blank" rel="noopener">
+              View source
+              <svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+
+          <article class="archive-card reveal-up">
+            <div class="archive-head">
+              <h3>Discord_Widget_Configurator</h3>
+              <span class="archived-tag">Archived</span>
+            </div>
+            <p>An interface injector for the Discord Developer Portal that provides one click profile widget configuration. This repository is archived and no longer active.</p>
+            <div class="chip-row">
+              <span class="chip">JavaScript</span>
+            </div>
+            <a class="gist-link" href="https://github.com/ItzMeShadow999/Discord_Widget_Configurator" target="_blank" rel="noopener">
+              View source
+              <svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+
+          <article class="archive-card reveal-up">
+            <div class="archive-head">
+              <h3>Minecraft Widget</h3>
+              <span class="archived-tag">Widgets ended</span>
+            </div>
+            <p>A profile widget config (schema v2) showing Minecraft account stats, importable through the Widget Configurator. Discord ended its Game Stats Widget experiment in July 2026, so this is kept for reference.</p>
+            <div class="chip-row">
+              <span class="chip">JSON</span>
+              <span class="chip">Discord widgets</span>
+            </div>
+            <a class="gist-link" href="https://gist.github.com/ItzMeShadow999/7dec37006a14ca124c79e2cd21a9e4bb" target="_blank" rel="noopener">
+              View gist
+              <svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+
+          <article class="archive-card reveal-up">
+            <div class="archive-head">
+              <h3>Discord Profile Updater GUI</h3>
+              <span class="archived-tag">Gist</span>
+            </div>
+            <p>PowerShell CLI and GUI tools for pushing Linked Roles profile metadata through Discord's API v9.</p>
+            <div class="chip-row">
+              <span class="chip">PowerShell</span>
+              <span class="chip">MIT</span>
+            </div>
+            <a class="gist-link" href="https://gist.github.com/ItzMeShadow999/2d88d134aa0037f5647302e927bdad5a" target="_blank" rel="noopener">
+              View gist
+              <svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+
+          <article class="archive-card reveal-up">
+            <div class="archive-head">
+              <h3>Glitched Avatar Decoration</h3>
+              <span class="archived-tag">Patched</span>
+            </div>
+            <p>Notes and previews for two glitched Discord avatar decorations. Patched, no longer works.</p>
+            <div class="chip-row">
+              <span class="chip">Markdown</span>
+            </div>
+            <a class="gist-link" href="https://gist.github.com/ItzMeShadow999/a6d980391b4d1d3b70e4fccfa91d8d73" target="_blank" rel="noopener">
+              View gist
+              <svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- GLOBAL FOOTER: defined once in footer.js (markup, socials, sitemap, dot-matrix wordmark). Do not copy it into pages. -->
+  <script src="js/footer.js"></script>
+
+  <!-- Now-playing chip: lives in the nav bar. visualizer.js draws the mini waveform from
+       precomputed data, soundcloud-player.js builds the chip and drives real playback. -->
+  <script src="js/binary-field.js"></script>
+  <script src="js/visualizer.js"></script>
+  <script src="js/soundcloud-player.js"></script>
+  <noscript><footer class="site-footer"><div class="section-inner footer-inner"><p>Shadow. Built by hand, 2026.</p></div></footer></noscript>
+
+  <script src="https://cdn.jsdelivr.net/npm/animejs@4/dist/bundles/anime.umd.min.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/nav-animation.js"></script>
+</body>
+</html>

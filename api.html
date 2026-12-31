@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API | Shadow</title>
+  <meta name="description" content="Live health of the CustomBadges Worker API: uptime, latency, and request volume.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://itzmeshadow.is-a.dev/api.html">
+  <link rel="preload" href="fonts/jetbrains-mono-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/jetbrains-mono-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="robots" content="index, follow">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/status.css">
+  <link rel="stylesheet" href="css/sc-player.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!--
+    GLOBAL NAV: shared by every page (index.html, archive.html, api.html). The "now playing" chip
+    (.sc-player) is a direct child of .site-header, BEFORE .header-inner, so it sits flush against
+    the true left edge of the header. Every page also loads css/sc-player.css plus js/visualizer.js
+    and js/soundcloud-player.js at the bottom, and js/cursor.js (the custom cursor) — it's global,
+    not index-only.
+    The chip is a PLAYLIST (data-tracks, a JSON array), not a single track: tracks play in that
+    order, auto-advance on finish, and loop back to the first track after the last one. To add,
+    remove or reorder a track, edit the JSON array below (and keep every other page's chip in
+    sync — this markup is duplicated per page, not templated). Each entry needs "url" (the
+    SoundCloud track page) and "waveform" (its precomputed bars file — a
+    compact binary, not JSON; see audio/convert_waveform.py).
+  -->
+  <header class="site-header" id="site-header">
+    <!-- Now playing: SoundCloud chip (album art, bar visualizer, track name, progress, timer).
+         Built by js/soundcloud-player.js from data-tracks (a JSON playlist). Pinned flush to the
+         left edge of the header itself (see .sc-player position rules in sc-player.css) so it never
+         inherits .header-inner's left padding. -->
+    <div class="sc-player" data-tracks='[
+        {"url":"https://soundcloud.com/perturbator/perturbator-future-club","waveform":"audio/waveform.bin"},
+        {"url":"https://soundcloud.com/recordmakers/11-kavinsky-nightcall-1","waveform":"audio/waveform_24freq_30fps.bin"},
+        {"url":"https://soundcloud.com/retrynth/moon-dust","waveform":"audio/moondust_waveform.bin"}
+      ]' role="group" aria-label="Now playing"></div>
+
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <svg class="logo-mark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg>
+        <span class="logo-text">Discord<small>literally.shadow</small></span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#side-quests">Side Quests</a>
+        <a href="index.html#experiments">Experiments</a>
+        <a href="archive.html">Archive</a>
+        <a href="api.html" aria-current="page">API</a>
+        <a href="https://github.com/ItzMeShadow999" target="_blank" rel="noopener">
+          GitHub
+        </a>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <nav aria-label="Mobile">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#side-quests">Side Quests</a>
+        <a href="index.html#experiments">Experiments</a>
+        <a href="archive.html">Archive</a>
+        <a href="api.html">API</a>
+        <a href="index.html#github">GitHub</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="status-page">
+      <div class="section-inner">
+        <div class="status-hero">
+          <div class="eyebrow" id="statusEyebrow"><span class="dot"></span> CustomBadges API</div>
+          <div id="statusPill" class="status-pill loading">
+            <span class="dot"></span>
+            <span id="statusPillText">Checking status…</span>
+          </div>
+          <div class="status-updated" id="statusUpdated">Waiting for first check…</div>
+          <button type="button" class="btn btn-ghost btn-small status-embed-btn" id="statusEmbedBtn" data-tooltip="Shows live status when shared on Discord/Twitter" aria-label="Copy embed link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+            <span id="statusEmbedBtnText">Copy embed link</span>
+          </button>
+        </div>
+
+        <div id="statusBody">
+          <div class="status-stats">
+            <div class="status-stat-card">
+              <div class="status-stat-label">Uptime (last hour)</div>
+              <div class="status-stat-value" id="statUptime">—</div>
+            </div>
+            <div class="status-stat-card">
+              <div class="status-stat-label">Avg. latency</div>
+              <div class="status-stat-value" id="statLatency">—</div>
+              <div class="status-stat-subvalue" id="statLatencyPercentiles"></div>
+            </div>
+            <div class="status-stat-card">
+              <div class="status-stat-label">Requests tracked</div>
+              <div class="status-stat-value" id="statRequests">—</div>
+            </div>
+          </div>
+
+          <div class="status-chart-title" id="statusSubsystemsTitle">Subsystems, last hour</div>
+          <div class="status-subsystems" id="statusSubsystems">
+            <div class="status-sub-card" data-cat="kvRead"><div class="status-sub-top"><span class="status-sub-dot"></span><span class="status-sub-name">KV Reads</span></div><div class="status-sub-value">—</div></div>
+            <div class="status-sub-card" data-cat="kvWrite"><div class="status-sub-top"><span class="status-sub-dot"></span><span class="status-sub-name">KV Writes</span></div><div class="status-sub-value">—</div></div>
+            <div class="status-sub-card" data-cat="kvDelete"><div class="status-sub-top"><span class="status-sub-dot"></span><span class="status-sub-name">KV Deletes</span></div><div class="status-sub-value">—</div></div>
+            <div class="status-sub-card" data-cat="verify"><div class="status-sub-top"><span class="status-sub-dot"></span><span class="status-sub-name">Discord Verify</span></div><div class="status-sub-value">—</div></div>
+          </div>
+
+          <div class="status-quota-wrap" id="statusQuotaWrap">
+            <div class="status-chart-title">Daily KV quota <span class="status-quota-note">(self-tracked estimate)</span></div>
+            <div class="status-quota-list" id="statusQuotaList"></div>
+          </div>
+
+          <div class="status-uptime-wrap" style="position:relative;">
+            <div class="status-chart-title" id="statusUptimeTitle">Uptime, last 30 days</div>
+            <div class="status-uptime-strip" id="statusUptimeStrip"></div>
+            <div class="status-uptime-caption" id="statusUptimeCaption"></div>
+            <div class="status-chart-tooltip" id="statusUptimeTooltip"></div>
+          </div>
+
+          <div class="status-chart-wrap">
+            <div class="status-chart-header">
+              <div class="status-chart-title" id="statusChartTitle">Activity per minute, last hour</div>
+              <div class="status-chart-legend" id="statusChartLegend"></div>
+            </div>
+            <div class="status-chart-canvas-wrap">
+              <canvas id="statusChart"></canvas>
+              <div class="status-chart-tooltip" id="statusChartTooltip"></div>
+            </div>
+            <div class="status-error-state" id="statusErrorState" style="display:none;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4M12 17h.01M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/></svg>
+              <span>Unable to reach the status service. Retrying every 50s…</span>
+            </div>
+          </div>
+
+          <div class="status-incidents-wrap">
+            <div class="status-chart-title">Recent incidents</div>
+            <div class="status-incidents-list" id="statusIncidentsList">
+              <div class="status-incidents-empty">No incidents recorded yet.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- GLOBAL FOOTER: defined once in footer.js (markup, socials, sitemap, dot-matrix wordmark). Do not copy it into pages. -->
+  <script src="js/footer.js"></script>
+
+  <!-- Now-playing chip: lives in the nav bar. visualizer.js draws the mini waveform from
+       precomputed data, soundcloud-player.js builds the chip and drives real playback. -->
+  <script src="js/binary-field.js"></script>
+  <script src="js/visualizer.js"></script>
+  <script src="js/soundcloud-player.js"></script>
+  <noscript><footer class="site-footer"><div class="section-inner footer-inner"><p>Shadow. Built by hand, 2026.</p></div></footer></noscript>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" onerror="window.__chartLoadFailed = true;"></script>
+  <script src="js/script.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/nav-animation.js"></script>
+  <script src="js/status.js"></script>
+</body>
+</html>

@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>Shadow (ItzMeShadow999) | Portfolio</title>
+  <meta name="description" content="Portfolio of Shadow (ItzMeShadow999). Builder of CustomBadges, a cross-client Discord badge system for Vencord, BetterDiscord, userscripts and browser extensions, plus a few browser tools and console scripts.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://itzmeshadow.is-a.dev/">
+  <link rel="preload" href="fonts/jetbrains-mono-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/jetbrains-mono-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- Warm the connections the loading screen + music player use (SoundCloud widget, oEmbed, artwork CDN) -->
+  <link rel="preconnect" href="https://w.soundcloud.com" crossorigin>
+  <link rel="preconnect" href="https://soundcloud.com" crossorigin>
+  <link rel="preconnect" href="https://i1.sndcdn.com" crossorigin>
+  <link rel="dns-prefetch" href="https://api-widget.soundcloud.com">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://itzmeshadow.is-a.dev/#website",
+        "url": "https://itzmeshadow.is-a.dev/",
+        "name": "Shadow (ItzMeShadow999)",
+        "alternateName": ["Shadow", "ItzMeShadow", "Itzmeshadow", "itzmeshadow999", "ItzMeShadow999", "Itz Me Shadow", "Its Me Shadow", "ItsMeShadow", "ItzMeShadow Portfolio", "Shadow Portfolio"],
+        "description": "Portfolio of Shadow (ItzMeShadow999), builder of CustomBadges and other Discord tools.",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://itzmeshadow.is-a.dev/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://itzmeshadow.is-a.dev/#person",
+        "name": "Shadow",
+        "alternateName": ["ItzMeShadow999", "ItzMeShadow", "Itzmeshadow", "itzmeshadow999", "Itz Me Shadow", "Itz Me Shadow 999", "Its Me Shadow", "ItsMeShadow", "ItsMeShadow999", "Shadow999", "ItzMeShadw999", "ItzMeShado999"],
+        "url": "https://itzmeshadow.is-a.dev/",
+        "description": "Developer who builds Discord tooling, including CustomBadges, a cross-client badge system for Vencord, BetterDiscord, userscripts and browser extensions.",
+        "knowsAbout": ["Discord plugins", "Vencord", "Cloudflare Workers", "TypeScript", "JavaScript", "Browser extensions"],
+        "sameAs": [
+          "https://github.com/ItzMeShadow999",
+          "https://www.youtube.com/@ItzMeShadow999",
+          "https://www.last.fm/user/ItzMeShadow999",
+          "https://shadow.skillissue.gg/",
+          "https://shadow.creepers.lol/"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://custombadges.pages.dev/#software",
+        "name": "CustomBadges",
+        "alternateName": ["Custom Badges", "CustomBadge", "Custom Badge", "Discord Custom Badges", "Discord Custom Badge", "Custom Discord Badges"],
+        "url": "https://custombadges.pages.dev/",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web, Windows, macOS, Linux",
+        "description": "Cross-client custom Discord profile badge system for Vencord, Equicord, BetterDiscord, userscripts and browser extensions.",
+        "author": { "@id": "https://itzmeshadow.is-a.dev/#person" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://itzmeshadow.is-a.dev/#badgemaxxer",
+        "name": "BadgeMaxxer",
+        "alternateName": ["Badge Maxxer", "BadgeMaxer", "Badge Maxer", "badgemaxxer.py", "Discord BadgeMaxxer", "Discord Badge Maxxer", "Discord Badge Maximizer", "Discord Badge Leveler", "Discord Badge Leveller", "Discord Badge Leveling", "Discord Badge Grinder", "Discord Badge Farmer", "Discord Badge Booster"],
+        "url": "https://github.com/ItzMeShadow999/BadgeMaxxer",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Windows, Linux, macOS, Android",
+        "softwareRequirements": "Python 3.9+",
+        "license": "https://opensource.org/licenses/MIT",
+        "description": "Single file Python tool for leveling Discord badges through Go Live stream time, game time and game variety.",
+        "author": { "@id": "https://itzmeshadow.is-a.dev/#person" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://itzmeshadow.is-a.dev/#game-larper",
+        "name": "Game Larper",
+        "alternateName": ["Game-Larper", "GameLarper", "GameLarper.exe", "GameLarper.py", "Game Larp", "Discord Game Larper", "Discord Game Larp", "Discord Game Faker", "Discord Fake Game Activity", "Discord Fake Playing Status"],
+        "url": "https://github.com/ItzMeShadow999/Game-Larper",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Windows, Linux",
+        "softwareRequirements": "Python 3.9+ with tkinter",
+        "license": "https://opensource.org/licenses/MIT",
+        "description": "Single file Python tool that pulls Discord's detectable games catalog and runs local stand-in processes so Discord shows the chosen games as playing.",
+        "author": { "@id": "https://itzmeshadow.is-a.dev/#person" }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Open Graph fallback: what Discord (and everywhere else) shows if the
+       component embed below can't be rendered. Swap in the real site URL
+       once this is deployed — "og:url" is a placeholder for now. -->
+  <meta property="og:title" content="ItzMeShadow999 — Portfolio">
+  <meta property="og:description" content="Wazp, I'm Shadow. I build stuff Discord doesn't.">
+  <meta property="og:image" content="https://i.ibb.co/xSYrmJm3/web-banner-banner.webp">
+  <meta property="og:url" content="https://itzmeshadow.is-a.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Shadow (ItzMeShadow999)">
+  <meta property="og:image:alt" content="ItzMeShadow999 portfolio banner">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ItzMeShadow999 — Portfolio">
+  <meta name="twitter:description" content="Wazp, I'm Shadow. I build stuff Discord doesn't.">
+  <meta name="twitter:image" content="https://i.ibb.co/xSYrmJm3/web-banner-banner.webp">
+
+  <!-- Discord link preview: replaces the standard OG card with a layout
+       built from Discord components (see /developers/link-previews/component-embeds).
+       Container -> banner image + heading, then a row of link buttons.
+       "Visit Site" is a placeholder URL — swap it for the real one once deployed. -->
+  <script id="discord:component-embed" type="application/json">
+  {
+    "component": {
+      "type": 17,
+      "accent_color": 6160384,
+      "components": [
+        {
+          "type": 10,
+          "content": "# ItzMeShadow999\nWazp, I'm Shadow. I build stuff Discord doesn't."
+        },
+        {
+          "type": 12,
+          "items": [
+            { "media": { "url": "https://i.ibb.co/xSYrmJm3/web-banner-banner.webp" } }
+          ]
+        },
+        { "type": 14, "spacing": 1 },
+        {
+          "type": 1,
+          "components": [
+            { "type": 2, "style": 5, "url": "https://github.com/ItzMeShadow999", "label": "GitHub" },
+            { "type": 2, "style": 5, "url": "https://www.youtube.com/@ItzMeShadow999", "label": "YouTube" },
+            { "type": 2, "style": 5, "url": "https://itzmeshadow.is-a.dev/", "label": "Visit Site" },
+            { "type": 2, "style": 5, "url": "https://www.last.fm/user/ItzMeShadow999", "label": "Last.fm" }
+          ]
+        }
+      ]
+    }
+  }
+  </script>
+  <script>document.documentElement.classList.add("js")</script>
+  <script>
+    /* Preloader skip check: runs before first paint. If this browser session
+       has already seen the loading screen (js/preloader.js sets this after
+       it finishes), mark <html> so the CSS rule ".preloader-skip #preloader"
+       hides it immediately — no flash of the loader on repeat page loads. */
+    try {
+      if (sessionStorage.getItem("shadow-preloader-seen")) {
+        document.documentElement.classList.add("preloader-skip");
+      }
+    } catch (e) {}
+  </script>
+  <script>
+    /* Debug helper: open the page with ?debug to print load errors on screen (handy on mobile) */
+    if (/[?&]debug\b/.test(location.search)) {
+      var dbgBox;
+      var dbgShow = function (msg) {
+        if (!dbgBox) {
+          dbgBox = document.createElement("pre");
+          dbgBox.style.cssText = "position:fixed;left:0;right:0;bottom:0;z-index:99999;margin:0;padding:10px;max-height:45vh;overflow:auto;background:#300;color:#fff;font:12px/1.4 monospace;white-space:pre-wrap";
+          document.documentElement.appendChild(dbgBox);
+        }
+        dbgBox.textContent += msg + "\n";
+      };
+      window.addEventListener("error", function (e) {
+        var t = e.target;
+        dbgShow(t && (t.src || t.href) ? "LOAD FAIL: " + (t.src || t.href) : "ERROR: " + e.message + " @ " + String(e.filename || "").split("/").pop() + ":" + e.lineno);
+      }, true);
+      window.addEventListener("unhandledrejection", function (e) { dbgShow("PROMISE: " + e.reason); });
+      window.addEventListener("load", function () {
+        setTimeout(function () {
+          dbgShow("status: js-class=" + document.documentElement.classList.contains("js") + " anime=" + typeof window.anime + " BinaryField=" + typeof window.BinaryField + " ready=" + window.__ready);
+        }, 3500);
+      });
+    }
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/sc-player.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <style>
+    /* Experiments: every gist row gets the same height (two lines of text),
+       with its content centered, so one-line and two-line rows look alike. */
+    .gist-item { min-height: 95px; align-items: center; }
+    @media (max-width: 860px) { .gist-item { min-height: 0; } }
+  </style>
+  <style>
+    /* "I know your IP" button (contact section). Self-contained: reuses the
+       existing .btn .btn-ghost .btn-small classes, only the result line is new. */
+    .ip-note { display: flex; flex-wrap: nowrap; align-items: center; justify-content: center; gap: 12px; }
+    .ip-note .btn { flex: 0 0 auto; white-space: nowrap; }
+    .ip-out { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.85em; opacity: 0.8; white-space: nowrap; }
+    @media (max-width: 600px) { .ip-note { gap: 8px; } .ip-out { font-size: 0.68em; } }
+    .ip-out:empty { display: none; }
+    .ip-out b { font-weight: 600; opacity: 1; }
+  </style>
+  <!-- Pulls live public repo / follower counts from the GitHub API client-side —
+       no backend involved — and caches the response in localStorage (see
+       js/github-stats.js for the cache TTL and full fallback chain).
+       Deferred so it starts downloading early without blocking render, and
+       falls back to cached or static numbers if the fetch fails. -->
+  <script src="js/github-stats.js" defer></script>
+</head>
+<body>
+
+  <!-- Preloader: first-visit-only loading screen. Shown once per browser
+       session (see js/preloader.js + the sessionStorage check in <head>).
+       Icon (/images/Shadow-Icon.png) + the wordmark
+       (/images/Shadow-Preloader.png), same height, dead center on
+       screen — icon spins continuously the whole time it's on screen
+       while both fade in left-to-right (soft mask sweep, not a hard
+       clip), with a segmented progress bar (live percentage readout)
+       pinned along the top edge. Once loading actually finishes and the
+       bar reaches 100%, "click anywhere to enter" appears below the
+       wordmark and everything holds there — the wordmark stays fully
+       shown, nothing fades yet — until the visitor clicks/taps anywhere
+       (or presses Enter/Space): that click both starts the site's music
+       (it forwards the click to .sc-player-hit, reusing that button's
+       own lazy-build-and-play logic, so this counts as the real user
+       gesture SoundCloud's autoplay policy needs) and releases the
+       normal exit — wordmark fades out right-to-left, then the whole
+       overlay fades (see preloader.js). -->
+  <div id="preloader" aria-hidden="true">
+    <div class="preloader-word">
+      <img class="preloader-icon" src="images/Shadow-Icon.png" alt="">
+      <img class="preloader-logo" src="images/Shadow-Preloader.png" alt="">
+    </div>
+    <p class="preloader-enter" id="preloader-enter">Click anywhere to enter</p>
+    <div class="preloader-loadbar">
+      <div id="preloader-bar-track"><div id="preloader-bar-fill"></div></div>
+      <span id="preloader-bar-percent">0%</span>
+    </div>
+  </div>
+  <script src="js/preloader.js"></script>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <!--
+    GLOBAL NAV (for AIs and humans editing this site)
+    The header below (desktop .primary-nav AND .mobile-nav) is shared by EVERY page:
+    index.html, archive.html, api.html, and any page added later.
+    - If you add, remove, rename or reorder a tab, or add a new page, update the nav in ALL pages, in BOTH the
+      desktop nav and the mobile nav. Keep the same tabs in the same order everywhere.
+    - Only three things may differ per page: (1) on index.html in-page links are "#work", on every other page they
+      are "index.html#work"; (2) the logo links to "#top" on index.html and "index.html" elsewhere;
+      (3) aria-current="page" goes on the tab for the page you are on, and only there.
+    - Every page must also load style.css and script.js (the nav toggle and header behavior live there),
+      plus js/cursor.js (the custom cursor) — it's global, not index-only.
+    - The "now playing" chip (.sc-player) IS part of the shared block and lives on every page: a direct
+      child of .site-header, BEFORE .header-inner, so it sits flush against the true left edge of the
+      header (outside the centered, padded nav container). Every page must also load css/sc-player.css
+      plus js/visualizer.js and js/soundcloud-player.js (in that order, at the bottom, like index.html does).
+    - The chip is a PLAYLIST (data-tracks, a JSON array), not a single track: tracks play in that
+      order, auto-advance on finish, and loop back to the first track after the last one. To add,
+      remove or reorder a track, edit the JSON array below (and keep every other page's chip in
+      sync — this markup is duplicated per page, not templated). Each entry needs "url" (the
+      SoundCloud track page) and "waveform" (its precomputed bars file — a
+      compact binary, not JSON; see audio/convert_waveform.py).
+  -->
+  <header class="site-header" id="site-header">
+    <!-- Now playing: SoundCloud chip (album art, bar visualizer, track name, progress, timer).
+         Built by js/soundcloud-player.js from data-tracks (a JSON playlist). Pinned flush to the
+         left edge of the header itself (see .sc-player position rules in sc-player.css) so it never
+         inherits .header-inner's left padding. -->
+    <div class="sc-player" data-tracks='[
+        {"url":"https://soundcloud.com/perturbator/perturbator-future-club","waveform":"audio/waveform.bin"},
+        {"url":"https://soundcloud.com/recordmakers/11-kavinsky-nightcall-1","waveform":"audio/waveform_24freq_30fps.bin"},
+        {"url":"https://soundcloud.com/retrynth/moon-dust","waveform":"audio/moondust_waveform.bin"}
+      ]' role="group" aria-label="Now playing"></div>
+
+    <div class="header-inner">
+      <a href="#top" class="logo">
+        <svg class="logo-mark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg>
+        <span class="logo-text">Discord<small>literally.shadow</small></span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#side-quests">Side Quests</a>
+        <a href="#experiments">Experiments</a>
+        <a href="archive.html">Archive</a>
+        <a href="api.html">API</a>
+        <a href="https://github.com/ItzMeShadow999" target="_blank" rel="noopener">
+          GitHub
+        </a>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <nav aria-label="Mobile">
+        <a href="#work">Work</a>
+        <a href="#side-quests">Side Quests</a>
+        <a href="#experiments">Experiments</a>
+        <a href="archive.html">Archive</a>
+        <a href="api.html">API</a>
+        <a href="#github">GitHub</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <p class="hero-eyebrow reveal-line"><span>// Stream more</span></p>
+
+        <h1 class="hero-title">
+          <span class="line"><span class="word">I</span> <span class="word">build</span> <span class="word">what</span></span>
+          <span class="line"><span class="word">Discord</span> <span class="word">skipped.</span></span>
+        </h1>
+
+        <p class="hero-sub reveal-up">
+          I'm Shadow. Most of what I ship lives around Discord: a badge plugin with its own backend,
+          a couple of browser tools, and a few small console scripts.
+        </p>
+
+        <div class="hero-actions reveal-up">
+          <a class="btn btn-primary" href="#work" data-no-preview>See what I'm building &rarr;</a>
+          <a class="btn btn-ghost" href="https://github.com/ItzMeShadow999" target="_blank" rel="noopener">
+            View GitHub
+            <svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="ha-panel"></div>
+        <svg class="ha-orbit" viewBox="0 0 1670 942" preserveAspectRatio="none">
+          <path d="M685 0C760 180 1050 250 1670 372"/>
+          <path d="M832 306C1050 170 1320 105 1520 107q80 2 150 23"/>
+          <path d="M1274 438C1100 565 960 660 959 728c1 45 55 48 115 43C1260 752 1500 660 1670 540"/>
+        </svg>
+        <svg class="ha-star" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg>
+        <svg class="ha-spark" viewBox="0 0 24 24"><path d="M12 0 24 12 12 24 0 12Z"/></svg>
+        <ul class="ha-list"><li>PLUGINS</li><li>SCRIPTS</li><li>DASHBOARDS</li><li>AND MORE</li></ul>
+        <div class="ha-base">SHADOW.DEV<span></span></div>
+        <i class="ha-corner ha-corner--l"></i><i class="ha-corner ha-corner--r"></i>
+        <i class="ha-ticks ha-ticks--a"></i><i class="ha-ticks ha-ticks--b"></i>
+      </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="intro" id="about">
+      <div class="section-inner intro-grid">
+        <h2 class="reveal-up">What I'm building</h2>
+        <div class="intro-body reveal-up">
+          <p>
+            CustomBadges is the main project right now: one custom profile badge that shows up on everyone's screen,
+            whether they run Vencord, BetterDiscord, a userscript or a browser extension. It's one Cloudflare Worker
+            backend with five ways to use it. Everything else here is smaller: a network checker, an image tool, and a few console scripts.
+          </p>
+          <ul class="fact-list">
+            <!-- The numbers below are the static fallback, used only if
+                 js/github-stats.js has neither a cached nor a live GitHub API
+                 response to work with (see that file for the full fallback chain). -->
+            <li><span class="fact-num" data-count="10">10</span><span class="fact-label">repositories</span></li>
+            <li><span class="fact-num" data-count="4">4</span><span class="fact-label">followers</span></li>
+            <li>
+              <span class="fact-num-static license-roll">
+                <span class="roll-mask"><span class="roll-word" data-roll="down">TS</span></span> / <span class="roll-mask"><span class="roll-word" data-roll="up">JS</span></span>
+              </span>
+              <span class="fact-label">main languages</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECT -->
+    <section class="featured" id="work">
+      <div class="section-inner">
+        <p class="eyebrow reveal-up">Main project</p>
+        <h2 class="featured-title reveal-up">CustomBadges</h2>
+
+        <div class="featured-grid">
+          <div class="featured-copy reveal-up">
+            <p>
+              CustomBadges prints your badge on anyone's screen: Vencord, Equicord, BetterDiscord, it doesn't matter which client they're on. Set it once on your account, and it's stamped everywhere from then on.
+            </p>
+
+            <ul class="feature-grid">
+              <li>Custom image, description, and per badge styling</li>
+              <li>Hover tooltip, plus a click to open popup card</li>
+              <li>Badge rotation across your saved badges</li>
+              <li>Importable and exportable badge packs</li>
+              <li>UserBoard: a full sidebar dashboard</li>
+              <li>Cloudflare Worker and KV backend, with session token verification for writes</li>
+            </ul>
+
+            <div class="chip-row">
+              <span class="chip">TypeScript</span>
+              <span class="chip">Javascript</span>
+              <a class="chip chip-link" href="https://custombadges.pages.dev/downloads#vencord" target="_blank" rel="noopener">Vencord plugin</a>
+              <a class="chip chip-link" href="https://custombadges.pages.dev/downloads#betterdiscord" target="_blank" rel="noopener">BetterDiscord plugin</a>
+              <a class="chip chip-link" href="https://custombadges.pages.dev/downloads#userscript" target="_blank" rel="noopener">UserScript</a>
+              <a class="chip chip-link" href="https://custombadges.pages.dev/downloads#extc" target="_blank" rel="noopener">Extension</a>
+              <span class="chip">Cloudflare Workers</span>
+              <span class="chip">GPL-3.0</span>
+              <span class="chip">MIT</span>
+              <span class="chip chip-accent">Status: active</span>
+            </div>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://custombadges.pages.dev/" target="_blank" rel="noopener">
+                Visit Website
+                <svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="btn btn-ghost" href="https://github.com/ItzMeShadow999/Badges" target="_blank" rel="noopener">
+                Badge presets repo
+                <svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <aside class="featured-side reveal-up">
+            <div class="demo-stage">
+              <p class="demo-caption">Sample badges, roughly how CustomBadges behaves. Hover, click, or rotate.</p>
+              <div class="demo-row">
+                <div class="badge-demo" id="badge-demo">
+                  <button class="badge-chip" id="badge-chip" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="badge-popup" aria-describedby="badge-tooltip">
+                    <span class="badge-glyph" id="chip-glyph" aria-hidden="true"><img src="images/heart.png" alt=""></span>
+                    <span id="chip-name">Shadow</span>
+                  </button>
+                  <div class="badge-tooltip" id="badge-tooltip" role="tooltip"><span class="badge-glyph" id="tip-glyph" aria-hidden="true"><img src="images/heart.png" alt=""></span><span id="tip-name">Shadow</span></div>
+                  <div class="badge-popup" id="badge-popup" role="dialog" aria-label="Badge details" hidden>
+                    <div class="badge-popup-head">
+                      <span class="badge-glyph large" id="pop-glyph" aria-hidden="true"><img src="images/heart.png" alt=""></span>
+                      <div>
+                        <p class="badge-popup-name" id="pop-name">Shadow</p>
+                        <p class="badge-popup-desc" id="pop-desc">Soo this is what it should look like XD.</p>
+                      </div>
+                      <button class="badge-popup-close" id="badge-popup-close" type="button" aria-label="Close badge details">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+                      </button>
+                    </div>
+                    <p class="badge-popup-foot">A simplified web version of the popup card.</p>
+                    <span class="bd-tail" aria-hidden="true"></span>
+                  </div>
+                </div>
+                <button class="btn btn-ghost btn-small" id="badge-rotate" type="button">Rotate badge</button>
+              </div>
+            </div>
+
+            <div class="side-card">
+              <p class="side-card-label">Stack</p>
+              <p class="side-card-value">TypeScript, Javascript, Vencord API, Cloudflare Workers, KV</p>
+            </div>
+            <div class="side-card">
+              <p class="side-card-label">License</p>
+              <p class="side-card-value">GPL-3.0-or-later / MIT</p>
+            </div>
+            <div class="side-card">
+              <p class="side-card-label">Auth</p>
+              <p class="side-card-value">Discord OAuth session tokens for writes. Reading badges needs nothing.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIDE QUESTS -->
+    <section class="side-quests" id="side-quests">
+      <div class="section-inner">
+        <p class="eyebrow reveal-up">Side quests</p>
+        <h2 class="reveal-up">A few things built for smaller, sharper problems.</h2>
+
+        <ol class="qr reveal-up">
+          <li class="qr-slat is-active" data-idx="01">
+            <button class="qr-tab" type="button" aria-expanded="true" aria-controls="qr-badgemaxxer">
+              <span class="qr-num" aria-hidden="true">01</span>
+              <span class="qr-name">BadgeMaxxer</span>
+              <span class="qr-plus" aria-hidden="true"></span>
+            </button>
+            <div class="qr-panel" id="qr-badgemaxxer">
+              <div class="qr-art qr-art--prog" aria-hidden="true">
+                <i data-l="stream" style="--v:.86"></i>
+                <i data-l="games" style="--v:.62"></i>
+                <i data-l="variety" style="--v:.38"></i>
+              </div>
+              <div class="qr-top">
+                <p class="qr-kind">Python tool for Windows | Linux | macOS | Android</p>
+                <h3 class="qr-title">BadgeMaxxer</h3>
+              </div>
+              <div class="qr-bottom">
+                <p>
+                  A single file Python tool for leveling Discord badges through Go Live stream time, game time and
+                  game variety. Run it, pick an option from the menu, and it works through the session for you.
+                  Runs on Python 3.9+ on Windows, Linux, macOS and Android.
+                </p>
+                <div class="chip-row">
+                  <span class="chip">Python</span>
+                  <span class="chip">Windows</span>
+                  <span class="chip">Linux</span>
+                  <span class="chip">macOS</span>
+                  <span class="chip">Android</span>
+                  <span class="chip">MIT</span>
+                </div>
+                <div class="quest-links">
+                  <a href="https://github.com/ItzMeShadow999/BadgeMaxxer" target="_blank" rel="noopener">
+                    Source
+                    <svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                  <div class="dl-menu">
+                    <button class="dl-btn" type="button" aria-expanded="false" aria-controls="dl-badgemaxxer">
+                      Download
+                      <svg class="dl-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="dl-pop" id="dl-badgemaxxer" hidden>
+                      <p class="dl-head">Download installer</p>
+                      <a class="dl-item" href="https://github.com/ItzMeShadow999/BadgeMaxxer/releases/latest/download/install.ps1" rel="noopener">
+                        <span class="dl-os">Windows (.ps1)</span><span class="dl-act">Download</span>
+                      </a>
+                      <a class="dl-item" href="https://github.com/ItzMeShadow999/BadgeMaxxer/releases/latest/download/install.sh" rel="noopener">
+                        <span class="dl-os">Linux / macOS / Android (.sh)</span><span class="dl-act">Download</span>
+                      </a>
+                      <p class="dl-head">Then run it</p>
+                      <div class="dl-cmd"><div class="dl-cmd-body"><span class="dl-cmd-os">Windows</span><code class="tk-line"><i class="tk-cmd">powershell</i> <i class="tk-flag">-ExecutionPolicy</i> <i class="tk-val">Bypass</i> <i class="tk-flag">-File</i> <i class="tk-file">install.ps1</i></code></div></div>
+                      <div class="dl-cmd"><div class="dl-cmd-body"><span class="dl-cmd-os">Linux / macOS / Android</span><code class="tk-line"><i class="tk-cmd">sh</i> <i class="tk-file">install.sh</i></code></div></div>
+                      <div class="dl-sep" aria-hidden="true"></div>
+                      <a class="dl-item" href="https://github.com/ItzMeShadow999/BadgeMaxxer/releases/latest" target="_blank" rel="noopener">
+                        <span class="dl-os">Releases</span>
+                        <span class="dl-act">Open
+                          <svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="qr-slat" data-idx="02">
+            <button class="qr-tab" type="button" aria-expanded="false" aria-controls="qr-usernetwork">
+              <span class="qr-num" aria-hidden="true">02</span>
+              <span class="qr-name">UserNetwork</span>
+              <span class="qr-plus" aria-hidden="true"></span>
+            </button>
+            <div class="qr-panel" id="qr-usernetwork">
+              <div class="qr-art qr-art--lat" aria-hidden="true">
+                <i style="--v:.42"></i><i style="--v:.7"></i><i style="--v:.55"></i><i style="--v:.92"></i><i style="--v:.3"></i>
+              </div>
+              <div class="qr-top">
+                <p class="qr-kind">Chrome extension</p>
+                <h3 class="qr-title">UserNetwork</h3>
+              </div>
+              <div class="qr-bottom">
+                <p>
+                  A Chrome extension that checks your current site's response time, your connection info, and live
+                  latency to five public DNS resolvers, all from one popup click.
+                </p>
+                <div class="chip-row">
+                  <span class="chip">Manifest V3</span>
+                  <span class="chip">Vanilla JS</span>
+                </div>
+                <div class="quest-links">
+                  <a href="https://github.com/ItzMeShadow999/UserNetwork" target="_blank" rel="noopener">
+                    Source
+                    <svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="qr-slat" data-idx="03">
+            <button class="qr-tab" type="button" aria-expanded="false" aria-controls="qr-overhear">
+              <span class="qr-num" aria-hidden="true">03</span>
+              <span class="qr-name">Overhear</span>
+              <span class="qr-plus" aria-hidden="true"></span>
+            </button>
+            <div class="qr-panel" id="qr-overhear">
+              <div class="qr-art qr-art--wave" aria-hidden="true">
+                <i style="--v:.3"></i><i style="--v:.55"></i><i style="--v:.8"></i><i style="--v:.45"></i><i style="--v:.95"></i><i style="--v:.6"></i><i style="--v:.35"></i><i style="--v:.75"></i><i style="--v:.5"></i><i style="--v:.9"></i><i style="--v:.4"></i><i style="--v:.65"></i><i style="--v:.85"></i><i style="--v:.3"></i><i style="--v:.55"></i><i style="--v:.7"></i><i style="--v:.4"></i><i style="--v:.25"></i>
+              </div>
+              <div class="qr-top">
+                <p class="qr-kind">Userscript and local server</p>
+                <h3 class="qr-title">Overhear</h3>
+              </div>
+              <div class="qr-bottom">
+                <p>
+                  A userscript that adds a music button to videos on YouTube, Instagram, X, Reddit and more. Click it
+                  and it listens for 12 seconds, matches the song, and hands you a ready to run yt-dlp command plus
+                  quick search links. Audio only goes to a local server on your own machine.
+                </p>
+                <div class="chip-row">
+                  <span class="chip">Userscript</span>
+                  <span class="chip">Python</span>
+                  <span class="chip">Flask</span>
+                </div>
+                <div class="quest-links">
+                  <a href="https://github.com/ItzMeShadow999/Overhear" target="_blank" rel="noopener">
+                    Source
+                    <svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="qr-slat" data-idx="04">
+            <button class="qr-tab" type="button" aria-expanded="false" aria-controls="qr-embed-builder">
+              <span class="qr-num" aria-hidden="true">04</span>
+              <span class="qr-name">Embed Builder</span>
+              <span class="qr-plus" aria-hidden="true"></span>
+            </button>
+            <div class="qr-panel" id="qr-embed-builder">
+              <div class="qr-art qr-art--card" aria-hidden="true">
+                <i style="--v:.55"></i><i style="--v:.9"></i><i style="--v:.7"></i>
+                <span class="qr-btns"><u></u><u></u></span>
+              </div>
+              <div class="qr-top">
+                <p class="qr-kind">Web tool</p>
+                <h3 class="qr-title">Discord Embed Builder</h3>
+              </div>
+              <div class="qr-bottom">
+                <p>
+                  Builds Discord component link embeds with a live preview. Put the pieces together, watch the card
+                  render as you go, then copy the finished HTML in one click.
+                </p>
+                <div class="chip-row">
+                  <span class="chip">JavaScript</span>
+                  <span class="chip">Cloudflare Pages</span>
+                  <span class="chip">MIT</span>
+                </div>
+                <div class="quest-links">
+                  <a href="https://discord-embed-builder-web.pages.dev/" target="_blank" rel="noopener">
+                    Visit site
+                    <svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                  <a href="https://github.com/ItzMeShadow999/Discord-Embed-builder" target="_blank" rel="noopener">
+                    Source
+                    <svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="qr-slat" data-idx="05">
+            <button class="qr-tab" type="button" aria-expanded="false" aria-controls="qr-game-larper">
+              <span class="qr-num" aria-hidden="true">05</span>
+              <span class="qr-name">Game Larper</span>
+              <span class="qr-plus" aria-hidden="true"></span>
+            </button>
+            <div class="qr-panel" id="qr-game-larper">
+              <div class="qr-art qr-art--larp" aria-hidden="true">
+                <i style="--n:0;--v:.2"></i><i style="--n:1;--v:.4"></i><i style="--n:2;--v:.6"></i><i style="--n:3;--v:.8"></i><i style="--n:4;--v:1"></i>
+              </div>
+              <div class="qr-top">
+                <p class="qr-kind">Python tool for Windows and Linux</p>
+                <h3 class="qr-title">Game Larper</h3>
+              </div>
+              <div class="qr-bottom">
+                <p>
+                  Pulls Discord's detectable games catalog (10,000+ titles), lets you queue games and set how long each
+                  one runs, then starts a harmless stand-in process per game so Discord shows it as playing. Single
+                  file, standard library only, with a ready to run Windows exe on the releases page. Nothing is sent
+                  to Discord and no token is needed.
+                </p>
+                <div class="chip-row">
+                  <span class="chip">Python</span>
+                  <span class="chip">Windows</span>
+                  <span class="chip">Linux</span>
+                  <span class="chip">MIT</span>
+                </div>
+                <div class="quest-links">
+                  <a href="https://github.com/ItzMeShadow999/Game-Larper" target="_blank" rel="noopener">
+                    Source
+                    <svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                  <a href="https://github.com/ItzMeShadow999/Game-Larper/releases/latest" target="_blank" rel="noopener">
+                    Download
+                    <svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- EXPERIMENTS -->
+    <section class="experiments" id="experiments">
+      <div class="section-inner">
+        <p class="eyebrow reveal-up">Experiments</p>
+        <h2 class="reveal-up">Small scripts, shared as gists.</h2>
+
+        <ul class="gist-list">
+          <li class="gist-item reveal-up">
+            <div class="gist-file">
+              <span class="gist-dot" aria-hidden="true"></span>
+              <span class="gist-name">QuestADblock.css</span>
+            </div>
+            <p class="gist-desc">Hides Discord's quest popups, nags, and gifting nudges with targeted class selectors. The Quests tab itself stays untouched.</p>
+            <a class="gist-link" href="https://gist.github.com/ItzMeShadow999/ffe4c976d2cf4331f4e88f2933d71e45" target="_blank" rel="noopener">
+              View gist
+              <svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </li>
+
+          <li class="gist-item reveal-up">
+            <div class="gist-file">
+              <span class="gist-dot" aria-hidden="true"></span>
+              <span class="gist-name">WebFPS.js</span>
+            </div>
+            <p class="gist-desc">A small console script that drops a live FPS counter onto any page.</p>
+            <a class="gist-link" href="https://gist.github.com/ItzMeShadow999/c0875c7554dbd3f09e740917027a9864" target="_blank" rel="noopener">
+              View gist
+              <svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </li>
+
+          <li class="gist-item reveal-up">
+            <div class="gist-file">
+              <span class="gist-dot" aria-hidden="true"></span>
+              <span class="gist-name">Message Affix.js</span>
+            </div>
+            <p class="gist-desc">A Vencord console panel that prefixes or suffixes every message you send, with formatting toggles and custom emoji insertion.</p>
+            <a class="gist-link" href="https://gist.github.com/ItzMeShadow999/5f04a07850646cd11c788a4df5b6293a" target="_blank" rel="noopener">
+              View gist
+              <svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </li>
+
+          <li class="gist-item reveal-up">
+            <div class="gist-file">
+              <span class="gist-dot" aria-hidden="true"></span>
+              <span class="gist-name">BadgesSize.css</span>
+            </div>
+            <p class="gist-desc">A QuickCSS snippet that resizes Discord profile badges with a single size variable. Default is about 22px.</p>
+            <a class="gist-link" href="https://gist.github.com/ItzMeShadow999/24260865bf2ea0d0d467d29169a016bf" target="_blank" rel="noopener">
+              View gist
+              <svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- GITHUB -->
+    <section class="github-section" id="github">
+      <div class="section-inner github-grid">
+        <div class="reveal-up">
+          <p class="eyebrow">On GitHub</p>
+          <h2>Everything here is public.</h2>
+          <p class="github-copy">
+            <!-- Static fallback ("10"), same chain as the stat blocks below —
+                 see js/github-stats.js, which keeps this in sync too. -->
+            <span class="fact-num-inline" data-count="10">10</span> public repositories, plus a few gists. Source, issues, and history are all in the open.
+          </p>
+          <a class="btn btn-primary" href="https://github.com/ItzMeShadow999?tab=repositories" target="_blank" rel="noopener">
+            View all repositories
+            <svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+
+        <div class="github-stats reveal-up">
+          <!-- Static fallback, same as the Featured-section stats above —
+               see js/github-stats.js for the cache-then-live-then-static chain. -->
+          <div class="stat">
+            <span class="fact-num" data-count="10">10</span>
+            <span class="fact-label">repositories</span>
+          </div>
+          <div class="stat">
+            <span class="fact-num" data-count="4">4</span>
+            <span class="fact-label">followers</span>
+          </div>
+          <div class="stat">
+            <span class="fact-num-static license-roll">
+              <span class="roll-mask"><span class="roll-word" data-roll="down">GPL</span></span> / <span class="roll-mask"><span class="roll-word" data-roll="up">MIT</span></span>
+            </span>
+            <span class="fact-label">licenses used</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="section-inner contact-inner">
+        <h2 class="reveal-up">Find the rest of it on GitHub.</h2>
+        <p class="reveal-up">
+          Source, issues, and whatever I'm currently breaking all live there.
+        </p>
+        <a class="btn btn-primary btn-large reveal-up" href="https://github.com/ItzMeShadow999" target="_blank" rel="noopener">
+          @ItzMeShadow999
+          <svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <p class="community-note reveal-up">
+          CustomBadges also has a small
+          <a href="https://discord.gg/PUYaka9Hy8" target="_blank" rel="noopener">Discord community server<svg class="ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          for support and badge pack sharing.
+        </p>
+        <!-- "I know your IP": runs entirely in the visitor's browser. The IP is fetched
+             from a public lookup (ipify, Cloudflare trace as fallback) and only shown
+             to the visitor. Nothing is sent to or stored by this site. -->
+        <p class="community-note ip-note reveal-up">
+          <button class="btn btn-ghost btn-small" id="ip-btn" type="button">I know your IP</button>
+          <span class="ip-out" id="ip-out" role="status" aria-live="polite"></span>
+        </p>
+        <!-- Aliases and mirrors line: removed from the visible page, kept hidden here.
+             The same names and mirror links are also in the JSON-LD (alternateName / sameAs) in <head>. -->
+        <p class="community-note reveal-up" hidden>
+          Also known as ItzMeShadow, Itz Me Shadow, ItzMeShadow999 and Shadow999. Mirrors:
+          <a href="https://shadow.skillissue.gg/" target="_blank" rel="noopener">shadow.skillissue.gg</a>,
+          <a href="https://shadow.creepers.lol/" target="_blank" rel="noopener">shadow.creepers.lol</a>.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- GLOBAL FOOTER: defined once in footer.js (markup, socials, sitemap, dot-matrix wordmark). Do not copy it into pages. -->
+  <script src="js/footer.js"></script>
+  <noscript><footer class="site-footer"><div class="section-inner footer-inner"><p>Shadow. Built by hand, 2026.</p></div></footer></noscript>
+
+  <script src="https://cdn.jsdelivr.net/npm/animejs@4/dist/bundles/anime.umd.min.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/nav-animation.js"></script>
+  <script src="js/quest-rail.js"></script>
+  <script>
+    /* BadgeMaxxer download menu: toggle the popup. */
+    (() => {
+      const menu = document.querySelector(".dl-menu");
+      if (!menu) return;
+      const btn = menu.querySelector(".dl-btn");
+      const pop = menu.querySelector(".dl-pop");
+      const set = (open) => { pop.hidden = !open; btn.setAttribute("aria-expanded", String(open)); };
+      btn.addEventListener("click", () => set(pop.hidden));
+      document.addEventListener("click", (e) => { if (!menu.contains(e.target)) set(false); });
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !pop.hidden) { set(false); btn.focus(); } });
+      document.querySelectorAll(".qr-tab").forEach((t) => t.addEventListener("pointerenter", () => set(false)));
+    })();
+  </script>
+  <script>
+    /* "I know your IP" button: looks up the visitor's own public IP and shows it back to them.
+       Client-side only. Tries ipify first, then Cloudflare's trace endpoint. */
+    (() => {
+      const btn = document.getElementById("ip-btn");
+      const out = document.getElementById("ip-out");
+      if (!btn || !out) return;
+      let busy = false;
+
+      const lookup = async () => {
+        /* IPv4 first: api.ipify.org only has IPv4 records, so it never answers with v6. */
+        try {
+          const r = await fetch("https://api.ipify.org?format=json", { cache: "no-store" });
+          const j = await r.json();
+          if (j && j.ip) return String(j.ip);
+        } catch (e) {}
+        /* No IPv4 route (v6-only network): fall back to the dual-stack endpoint, which returns the v6 address. */
+        try {
+          const r = await fetch("https://api64.ipify.org?format=json", { cache: "no-store" });
+          const j = await r.json();
+          if (j && j.ip) return String(j.ip);
+        } catch (e) {}
+        try {
+          const r = await fetch("https://www.cloudflare.com/cdn-cgi/trace", { cache: "no-store" });
+          const m = (await r.text()).match(/^ip=(.+)$/m);
+          if (m) return m[1].trim();
+        } catch (e) {}
+        return null;
+      };
+
+      btn.addEventListener("click", async () => {
+        if (busy) return;
+        busy = true;
+        out.textContent = "Looking...";
+        const ip = await lookup();
+        out.textContent = "";
+        if (ip) {
+          const b = document.createElement("b");
+          b.textContent = ip;
+          out.append("Yep: ", b, ". Every site you open sees it.");
+        } else {
+          out.textContent = "Couldn't find it. Maybe you're hiding. Nice.";
+        }
+        busy = false;
+      });
+    })();
+  </script>
+
+  <!-- Now-playing chip: lives in the nav bar. visualizer.js draws the mini waveform from
+       precomputed data, soundcloud-player.js builds the chip and drives real playback. -->
+  <script src="js/visualizer.js"></script>
+  <script src="js/soundcloud-player.js"></script>
+  <script>setTimeout(function () { if (!window.__ready) document.documentElement.classList.remove("js"); }, 3000);</script>
+</body>
+</html>
